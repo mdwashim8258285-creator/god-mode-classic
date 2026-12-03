@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="বাস্তবতার গল্প — জীবনের শিক্ষা, অনুপ্রেরণা ও ভৌতিক গল্প।">
+  <title>বাস্তবতার গল্প</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="বাস্তবতার গল্প হোম">বাস্তবতার <span>গল্প</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="মেনু খুলুন">☰</button>
+    <nav id="mainNav">
+      <a href="#home">হোম</a>
+      <a href="#stories">গল্পসমূহ</a>
+      <a href="#about">আমাদের সম্পর্কে</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">প্রতিটি গল্পে থাকুক জীবনের ছোঁয়া</p>
+        <h1>কিছু গল্প শুধু শোনা নয়,<br><span>অনুভব করার।</span></h1>
+        <p>বাস্তবতা, শিক্ষা, অনুপ্রেরণা ও রহস্যে ভরা গল্পের ছোট্ট ঠিকানা।</p>
+        <a class="primary-btn" href="#stories">গল্প পড়ুন</a>
+      </div>
+    </section>
+
+    <section class="section" id="stories">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">আমাদের সংগ্রহ</p>
+          <h2>জনপ্রিয় গল্প</h2>
+        </div>
+        <input id="searchInput" type="search" placeholder="গল্প খুঁজুন..." aria-label="গল্প খুঁজুন">
+      </div>
+      <div class="filters" aria-label="গল্পের বিভাগ">
+        <button class="filter active" data-category="সব">সব গল্প</button>
+        <button class="filter" data-category="জীবনের শিক্ষা">জীবনের শিক্ষা</button>
+        <button class="filter" data-category="অনুপ্রেরণা">অনুপ্রেরণা</button>
+        <button class="filter" data-category="ভৌতিক">ভৌতিক</button>
+      </div>
+      <div class="story-grid" id="storyGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>কোনো গল্প পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।</p>
+    </section>
+
+    <section class="about section" id="about">
+      <p class="eyebrow">আমাদের কথা</p>
+      <h2>বাস্তবতার গল্প</h2>
+      <p>মানুষের জীবন, অনুভূতি, সংগ্রাম আর কল্পনার গল্প—সহজ বাংলায় সবার কাছে পৌঁছে দেওয়াই আমাদের উদ্দেশ্য।</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> বাস্তবতার গল্প। সর্বস্বত্ব সংরক্ষিত।</p>
+  </footer>
+
+  <dialog id="storyDialog">
+    <button class="dialog-close" id="dialogClose" aria-label="বন্ধ করুন">×</button>
+    <p class="eyebrow" id="dialogCategory"></p>
+    <h2 id="dialogTitle"></h2>
+    <p id="dialogText" class="dialog-text"></p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
